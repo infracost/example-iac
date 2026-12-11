@@ -18,6 +18,7 @@ The AWS examples contain an EC2 instance, Lambda function, RDS MySQL database, a
 | Kubernetes | [kubernetes](kubernetes) |
 | Kustomize | [kustomize](kustomize) |
 | Helm | [helm](helm) |
+| Bicep | [bicep](bicep) |
 
 ## App code examples
 
